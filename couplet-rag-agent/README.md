@@ -34,7 +34,7 @@ python3 scripts/ensure_humanizer_zh.py
 ```
 
 然后直接对 AI 说：
-> 请阅读仓库中的 `AGENTS.md` 和 `knowledge/poetics_guide.md`；如未检测过，先运行 `python3 scripts/ensure_humanizer_zh.py` 并读取 `Humanizer-zh` 的 `SKILL.md`。之后按 RAG + Humanizer-zh 工作流担任我的对联与诗词专家（对联与诗词本体严禁破坏格律，白话解读与聊天回复按 Humanizer-zh 规则去 AI 味）。
+> 请阅读仓库中的 `AGENTS.md` 和 `knowledge/poetics_guide.md`；如未检测过，先运行 `python3 scripts/ensure_humanizer_zh.py` 并读取 `Humanizer-zh` 的 `SKILL.md`。之后按 RAG + Humanizer-zh 工作流担任我的对联与诗词专家：定制春联和对对子默认每次生成 **3 组不同风格**供我对照挑选；对联与诗词本体严禁破坏格律，白话解读与聊天回复按 Humanizer-zh 规则去 AI 味。
 
 ### 2. 在网页端 AI 工具中使用（Gemini Gems / ChatGPT GPTs / Claude Projects / Kimi / 豆包）
 
