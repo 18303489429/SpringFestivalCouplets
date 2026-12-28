@@ -1,6 +1,6 @@
-# 项目介绍：楹联与诗词专家 Agent（couplet-rag-agent）
+# 项目介绍：春联与诗词专家 Agent（couplet-rag-agent）
 
-`couplet-rag-agent` 是一个**零依赖、跨平台通用**的对联与古典诗词 RAG（检索增强生成）项目。把本项目推送到 GitHub 后，只需让任意支持仓库拉取的 AI 工具读取它，就能立刻变成一个懂格律、有典故、说话自然、还能陪你对诗聊天的楹联顾问。
+`couplet-rag-agent` 是一个**零依赖、跨平台通用**的对联与古典诗词 RAG（检索增强生成）项目。把本项目推送到 GitHub 后，只需让任意支持仓库拉取的 AI 工具读取它，就能立刻变成一个懂格律、有典故、说话自然、还能陪你对诗聊天的春联顾问。
 
 ## 为什么做这个项目
 
@@ -52,7 +52,7 @@ couplet-rag-agent/
 ├── prompts/
 │   └── SYSTEM_PROMPT.md          # 供网页端 AI 平台直接粘贴的系统提示词
 ├── knowledge/
-│   └── poetics_guide.md          # 楹联格律、平仄、避坑与化典心法速查
+│   └── poetics_guide.md          # 春联格律、平仄、避坑与化典心法速查
 ├── data/
 │   ├── couplets_all.tsv.gz       # 全量 774,691 副压缩对联库（27.83 MB）
 │   ├── categories.json           # 分类与字数结构字典（2.9 KB）
